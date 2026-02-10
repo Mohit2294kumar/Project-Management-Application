@@ -1,0 +1,98 @@
+.input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Button Styles */
+.button {
+    padding: 10px 20px;
+    background-color: #2aa530;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #081e67;
+}
+
+/* Form Container */
+.formContainer {
+    width: 100%;
+}
+
+/* Projects Container */
+.projectsContainer {
+    width: 100%;
+}
+
+/* Column Styles */
+.column {
+    width: 80%;
+}
+
+/* Project Styles */
+.project {
+    margin-bottom: 10px;
+}
+
+/* Header Styles */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    max-height: 80px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #007f00;
+    /* Green underline */
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #007f00;
+    /* Green text */
+}
+
+/* Main Content */
+.mainContent {
+    display: grid;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* Base Button Styles */
+.status-button {
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 0;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease, border 0.3s ease;
+    background-color: white;
+    margin: 0 8px 0 0;
+    display: inline-block;
+}
+
+/* Color for the active button */
+.status-button.active {
+    background-color: green;
+    color: white;
+}
+
+.status-button.disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
